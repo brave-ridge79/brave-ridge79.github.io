@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中午字幕一二三中文_中文字幕一二三在线解析_中午字幕一二三中文字幕站</title>
+<meta name="description" content="中午字幕一二三中文是专注中文字幕整理与字幕工具解析的品牌站点，提供字幕检索、字幕格式说明与中文影视字幕资讯。">
+<meta name="keywords" content="中午字幕一二三中文,中文字幕,字幕解析,字幕工具,字幕资讯">
+<link rel="canonical" href="https://www.zhongwuzimu123.com/">
+<style>
+  :root{
+    --primary:#1f5f8b;
+    --primary-dark:#154463;
+    --primary-light:#e6f1f8;
+    --accent:#c9772b;
+    --accent-light:#fdf1e3;
+    --ink:#16232d;
+    --ink-soft:#43535f;
+    --line:#d5e0e8;
+    --bg:#f4f8fb;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(22,50,70,.08);
+    --shadow-hover:0 12px 34px rgba(22,50,70,.16);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95rem,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--primary-dark);text-decoration:none}
+  a:hover{color:var(--accent)}
+  ul{list-style:none}
+  .wrap{width:min(1180px,92%);margin-inline:auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem}
+
+  /* Header */
+  header.site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;color:var(--primary-dark)}
+  .brand .logo{
+    width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+  }
+  .brand small{display:block;font-weight:400;font-size:.72rem;color:var(--ink-soft);letter-spacing:.5px}
+  nav.main-nav ul{display:flex;gap:1.4rem;align-items:center}
+  nav.main-nav a{color:var(--ink-soft);font-size:.93rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--primary);border-bottom-color:var(--primary);outline:none}
+  .nav-toggle{
+    display:none;border:1px solid var(--line);background:var(--white);
+    border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--primary-dark);cursor:pointer;
+  }
+  .search-mini{display:flex;align-items:center;gap:.4rem}
+  .search-mini input{
+    width:170px;padding:.42rem .7rem;border:1px solid var(--line);border-radius:9px;
+    font-size:.88rem;background:var(--white);color:var(--ink);transition:.2s;
+  }
+  .search-mini input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px var(--primary-light)}
+  .search-mini button{
+    border:none;background:var(--primary);color:#fff;border-radius:9px;padding:.45rem .8rem;
+    font-size:.85rem;cursor:pointer;transition:.2s;
+  }
+  .search-mini button:hover{background:var(--primary-dark)}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#e7f1f8 0%,#f7fbfe 55%,#fcf2e6 100%);
+    padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .hero .eyebrow{
+    display:inline-block;background:var(--primary-light);color:var(--primary-dark);
+    font-size:.78rem;letter-spacing:1px;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  h1{
+    font-size:clamp(1.7rem,3.6vw,2.6rem);
+    line-height:1.28;letter-spacing:.5px;color:var(--primary-dark);margin-bottom:1rem;
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{color:var(--ink-soft);font-size:clamp(.95rem,1.1vw,1.05rem);max-width:34em;margin-bottom:1.5rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border-radius:10px;
+    padding:.72rem 1.35rem;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+    transition:.22s;font-weight:600;
+  }
+  .btn-primary{background:var(--primary);color:#fff}
+  .btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+  .btn-ghost{background:var(--white);color:var(--primary-dark);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}
+  .hero-figure{position:relative}
+  .hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .hero-badge{
+    position:absolute;left:-6%;bottom:8%;background:var(--white);border:1px solid var(--line);
+    border-radius:12px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+  }
+  .hero-badge strong{color:var(--primary-dark);font-size:1.1rem;display:block}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:30rem}
+  .stats div{background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:12px;padding:.7rem .5rem;text-align:center}
+  .stats b{display:block;color:var(--accent);font-size:1.25rem}
+  .stats span{font-size:.78rem;color:var(--ink-soft)}
+
+  /* Sections */
+  section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+  .sec-head{max-width:44rem;margin-bottom:2rem}
+  .sec-head .kicker{color:var(--accent);font-size:.8rem;letter-spacing:2px;font-weight:700;display:block;margin-bottom:.5rem}
+  h2{font-size:clamp(1.35rem,2.3vw,1.85rem);color:var(--primary-dark);line-height:1.35;margin-bottom:.7rem}
+  h3{font-size:clamp(1.05rem,1.5vw,1.2rem);color:var(--primary-dark);margin-bottom:.5rem}
+  .sec-head p{color:var(--ink-soft)}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:var(--shadow);transition:.25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#b9d2e3}
+  .card .ico{
+    width:44px;height:44px;border-radius:12px;background:var(--primary-light);color:var(--primary-dark);
+    display:grid;place-items:center;font-size:1.2rem;margin-bottom:.9rem;
+  }
+  .card p{color:var(--ink-soft);font-size:.92rem}
+
+  /* Filter items */
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+    border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--primary);color:var(--primary)}
+  .chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .sub-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .item-card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+  }
+  .item-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+  .item-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+  .item-card .body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .tagline{display:flex;gap:.4rem;flex-wrap:wrap}
+  .tagline span{font-size:.72rem;background:var(--accent-light);color:var(--accent);padding:.15rem .55rem;border-radius:6px}
+  .item-card h3{font-size:1.02rem;margin-bottom:0}
+  .item-card p{color:var(--ink-soft);font-size:.88rem;flex:1}
+  .meta-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+  .like-btn,.fav-btn{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--white);
+    border-radius:999px;padding:.3rem .8rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary)}
+  .like-btn.on{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark);font-weight:700}
+  .fav-btn.on{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:700}
+  .empty-tip{color:var(--ink-soft);font-size:.9rem;padding:1rem 0}
+
+  /* News list */
+  .news-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+  .news-main img{border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:1rem;aspect-ratio:16/8;object-fit:cover;width:100%}
+  .news-main h3{font-size:1.2rem;margin-bottom:.6rem}
+  .news-main p{color:var(--ink-soft);font-size:.93rem}
+  .news-list li{
+    padding:.85rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.8rem;align-items:flex-start;
+  }
+  .news-list li:last-child{border-bottom:none}
+  .news-list time{font-size:.76rem;color:var(--accent);white-space:nowrap;padding-top:.2rem;font-weight:700}
+  .news-list span{font-size:.9rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq{max-width:52rem}
+  .faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:.98rem;
+    font-weight:600;color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:var(--primary-light)}
+  .faq-q .arrow{transition:.25s;color:var(--accent);font-size:.8rem}
+  .faq-item.open .arrow{transform:rotate(180deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+  .faq-a p{padding:.2rem 0 1rem;color:var(--ink-soft);font-size:.9rem}
+  .faq-item.open .faq-a{max-height:24rem}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,var(--primary-dark),var(--primary) 60%,#2b7bab);
+    color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#d9ecf7;max-width:38rem;margin:0 auto 1.4rem}
+  .cta .btn-primary{background:var(--accent)}
+  .cta .btn-primary:hover{background:#a95f1f}
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:99;max-width:86vw;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .back-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:var(--white);color:var(--primary-dark);font-size:1.1rem;
+    cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  .back-top.show{opacity:1;pointer-events:auto}
+  .back-top:hover{background:var(--primary);color:#fff}
+
+  /* Footer */
+  footer.site-footer{background:#122c3d;color:#b9d0dd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:1.6rem}
+  footer.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+  footer.site-footer a{color:#b9d0dd;font-size:.86rem}
+  footer.site-footer a:hover{color:#fff}
+  footer.site-footer li{padding:.25rem 0}
+  footer.site-footer p{font-size:.86rem;line-height:1.8}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.8rem;text-align:center;color:#8fadbe}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{max-width:560px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .sub-list{grid-template-columns:repeat(2,1fr)}
+    .news-grid{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    nav.main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--white);border-bottom:1px solid var(--line);
+      padding:1rem 5%;box-shadow:var(--shadow);
+    }
+    nav.main-nav.open{display:block}
+    nav.main-nav ul{flex-direction:column;align-items:flex-start;gap:.9rem}
+    .search-mini input{width:120px}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .sub-list{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(3,1fr);max-width:none}
+    .hero-badge{left:0;bottom:-12px}
+    .footer-grid{grid-template-columns:1fr}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中午字幕一二三中文",
+  "alternateName":"中文一二三字幕",
+  "url":"https://www.zhongwuzimu123.com/",
+  "description":"中午字幕一二三中文专注中文字幕整理、字幕解析与字幕资讯，帮助用户理解中文字幕格式与字幕工具。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中午字幕一二三中文",
+    "url":"https://www.zhongwuzimu123.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhongwuzimu123.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top">
+      <span class="logo">字幕</span>
+      <span>中午字幕一二三中文<small>中文字幕整理与解析</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#topics">字幕专题</a></li>
+        <li><a href="#news">字幕资讯</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-mini" id="searchForm" role="search" onsubmit="return false;">
+      <input type="search" id="searchInput" placeholder="搜索字幕专题" aria-label="搜索字幕专题">
+      <button type="submit" aria-label="执行搜索">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中文字幕工具 · 字幕格式解析 · 字幕资讯</span>
+        <h1 id="hero-title">中午字幕一二三中文：中文字幕整理与解析的<em>可靠入口</em></h1>
+        <p class="lead">中午字幕一二三中文围绕中文字幕的获取方式、格式说明与使用技巧展开内容整理，把零散的字幕知识归纳成清晰的专题。无论你想了解 SRT 与 ASS 的差别，还是想梳理一部作品的字幕时间轴，这里都提供了可直接参考的中文字幕说明。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览字幕专题</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="stats" aria-label="站点数据概览">
+          <div><b>128</b><span>字幕专题整理</span></div>
+          <div><b>36</b><span>格式解析条目</span></div>
+          <div><b>9</b><span>字幕工具点评</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="影院放映厅画面，中文字幕在一二三字幕专题中被系统整理的场景示意" loading="eager" width="900" height="600">
+        <div class="hero-badge"><strong>12/03</strong>今日新增字幕解析 6 条</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌介绍</span>
+        <h2 id="about-title">中午字幕一二三中文在做什么</h2>
+        <p>我们以“中午字幕一二三中文”为品牌名，把中文字幕相关的知识拆成可检索、可对照、可复用的内容单元，让浏览者用更短的时间找到准确的字幕说明。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">▤</div>
+          <h3>字幕格式科普</h3>
+          <p>从中文字幕的常见承载格式讲起，SRT、ASS、VTT 各有使用场景。中午字幕一二三中文用对照说明讲清编码、样式与时间轴三段结构，避免在字幕编辑时出现乱码或错位。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◷</div>
+          <h3>时间轴校对方法</h3>
+          <p>字幕观看体验的一大关键是时间轴对齐。本品牌整理了逐句校对的流程，包括首句定锚、整段平移、残余误差微调三步，让中文字幕与画面口型更贴合。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>双语字幕观察</h3>
+          <p>双语中文字幕涉及换行、字号与行距的取舍。中午字幕一二三中文以观影可读性为尺度，记录上下排布与单行显示的适用条件，帮助读者按屏幕尺寸选择方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">字幕专题</span>
+        <h2 id="topics-title">按类型筛选的中文字幕专题</h2>
+        <p>点击标签可即时筛选专题，也可以在上方搜索框中输入关键词过滤。所有专题均围绕中文字幕的整理与解析展开。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="字幕专题标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="format">格式解析</button>
+        <button class="chip" data-filter="tool">字幕工具</button>
+        <button class="chip" data-filter="lang">语言对照</button>
+        <button class="chip" data-filter="review">字幕点评</button>
+      </div>
+
+      <div class="sub-list" id="topicList">
+        <article class="item-card" data-cat="format" data-title="SRT字幕结构拆解">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="电脑屏幕上的文本编辑界面，用于展示 SRT 中文字幕结构拆解" loading="lazy" width="700" height="394">
+          <div class="body">
+            <div class="tagline"><span>格式解析</span><span>入门</span></div>
+            <h3>SRT字幕结构拆解</h3>
+            <p>SRT 以序号、时间码、文本三行为一组。中午字幕一二三中文提示：时间码写成 00:00:01,000 格式，逗号分隔毫秒，上传前务必检查编码为 UTF-8。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="86">♡ <span>86</span> 赞</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="format" data-title="ASS字幕样式与定位">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=80" alt="视频剪辑软件时间轴界面，对应 ASS 中文字幕样式与定位说明" loading="lazy" width="700" height="394">
+          <div class="body">
+            <div class="tagline"><span>格式解析</span><span>进阶</span></div>
+            <h3>ASS字幕样式与定位</h3>
+            <p>ASS 支持字体、描边、位置与特效。中午字幕一二三中文建议先固定 Style 段，再改写 Dialogue 行，避免每句字幕重复声明样式导致文件臃肿。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="64">♡ <span>64</span> 赞</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="tool" data-title="字幕拼接与拆分工具思路">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=700&q=80" alt="显示代码的显示器，体现中文字幕拼接与拆分工具的处理思路" loading="lazy" width="700" height="394">
+          <div class="body">
+            <div class="tagline"><span>字幕工具</span><span>实操</span></div>
+            <h3>字幕拼接与拆分工具思路</h3>
+            <p>多集字幕需要拼接时，先统一时间码偏移量再合并，能显著降低错位概率。中午字幕一二三中文把这一流程整理成可核对的操作清单。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="51">♡ <span>51</span> 赞</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="lang" data-title="中日双语字幕排版对照">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=80" alt="书架与阅读场景，对应中日双语中文字幕排版对照专题" loading="lazy" width="700" height="394">
+          <div class="body">
+            <div class="tagline"><span>语言对照</span><span>排版</span></div>
+            <h3>中日双语字幕排版对照</h3>
+            <p>中文与日文假名混排时，行距过小会导致可读性下降。中午字幕一二三中文建议双语字幕行距不小于字号的 1.2 倍，并在移动端优先单行显示。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="73">♡ <span>73</span> 赞</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="lang" data-title="中英字幕上下排布取舍">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="桌面上的书本与笔记，用于中英双语中文字幕排布取舍的说明" loading="lazy" width="700" height="394">
+          <div class="body">
+            <div class="tagline"><span>语言对照</span><span>方案</span></div>
+            <h3>中英字幕上下排布取舍</h3>
+            <p>英文较长时，下排放英文易超出安全区。中午字幕一二三中文记录了两套排布策略，并按 1080p 与移动端两种画面比例分别给出建议。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="58">♡ <span>58</span> 赞</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="review" data-title="中文字幕可读性观察笔记">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="电影胶片与放映设备，对应中文字幕可读性观察笔记" loading="lazy" width="700" height="394">
+          <div class="body">
+            <div class="tagline"><span>字幕点评</span><span>观察</span></div>
+            <h3>中文字幕可读性观察笔记</h3>
+            <p>字幕停留时长、单行字数与断句位置共同决定观看舒适度。中午字幕一二三中文以实际观看节奏为准，整理出适合中文阅读的断句经验。</p>
+            <div class="meta-row">
+              <button class="like-btn" data-count="92">♡ <span>92</span> 赞</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配的字幕专题，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">字幕资讯</span>
+        <h2 id="news-title">近期中文字幕动态与观察</h2>
+        <p>以下为本站整理的字幕相关动态，聚焦中文字幕呈现方式与工具使用体验的变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=900&q=80" alt="家庭影院观影环境，用于中文字幕显示规格调整的资讯配图" loading="lazy" width="900" height="450">
+          <h3>中文字幕显示规格在移动端被重新关注</h3>
+          <p>随着竖屏观看比例上升，中文字幕的单行字数上限成为讨论焦点。中午字幕一二三中文注意到，不少字幕制作者开始在移动端单独提供大字版本，把单行控制在 16 字以内，并提高字幕底部安全距离。这一变化让中文字幕在小屏设备上的可读性明显改善，也让字幕格式的适配工作更细分。对普通观看者而言，选择与设备匹配的字幕版本，比追求更多特效更实用。</p>
+        </article>
+        <ul class="news-list">
+          <li><time datetime="2026-12-03">12-03</time><span>字幕时间轴偏移校正清单更新，新增三种常见帧率下的换算说明。</span></li>
+          <li><time datetime="2026-11-28">11-28</time><span>中文字幕编码规范讨论：UTF-8 与带 BOM 版本在播放器中的兼容差异。</span></li>
+          <li><time datetime="2026-11-21">11-21</time><span>双语字幕行距实验记录发布，覆盖手机、平板与投影三种观看距离。</span></li>
+          <li><time datetime="2026-11-15">11-15</time><span>字幕工具评测补充：批量替换文本时如何避免误改时间码。</span></li>
+          <li><time datetime="2026-11-09">11-09</time><span>中文字幕断句与阅读节奏专题上线，附可直接套用的断句原则。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">使用指南</span>
+        <h2 id="guide-title">中文字幕整理的三步工作法</h2>
+        <p>中午字幕一二三中文把字幕整理拆成准备、校对、输出三个阶段，每个阶段只关注一件事，减少返工。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>准备：统一编码与命名</h3>
+          <p>开始整理前，先确认中文字幕文件为 UTF-8 编码，并按作品名加集数的方式统一命名。文件名规范能避免播放器自动匹配失败，也让后续查找更高效。中午字幕一二三中文建议把原文件与校对稿分目录存放，便于回退。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>校对：先对齐再改字</h3>
+          <p>校对顺序应先处理时间轴，再处理文本。因为时间轴整体平移会带动所有句子，先改文本反而增加重复工作量。找到首句口型锚点后，用整段偏移量校正，再逐句检查长句是否被切得过碎。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>输出：按目标设备选格式</h3>
+          <p>电视与投影更适合带样式的 ASS 中文字幕，移动端与网页播放则更适合轻量的 SRT 或 VTT。中午字幕一二三中文建议保留一份纯文本版本，作为后续修改的底稿。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">4</div>
+          <h3>复查：用最挑剔的设备看一遍</h3>
+          <p>把成品放到屏幕最小、亮度最低的设备上复查，是最有效的检查方式。如果中文字幕在小屏上仍能读清，通常说明字号、行距与断句都处在合理区间。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于中文字幕的常见疑问</h2>
+        <p>点击问题展开答案，内容涵盖格式、编码与显示三类高频疑问。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中文字幕出现乱码是格式问题还是编码问题？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>大多数乱码源于编码不一致。中文字幕文件若以 GBK 保存而播放器按 UTF-8 读取，就会出现乱码。中午字幕一二三中文建议统一转为 UTF-8，并保留一份原始文件以便对照。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">SRT 和 ASS 应该怎么选？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>SRT 结构简单、兼容性好，适合大多数播放环境；ASS 支持样式与定位，适合需要特效或特殊排版的双语中文字幕。观看端支持有限时，优先选 SRT 更稳妥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">字幕时间轴整体偏移怎么处理？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>先确定统一的偏移秒数，再对全部时间码做同量平移，比逐句修改更可靠。若偏移量前后不一致，说明源文件存在分段误差，需要分区间处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双语中文字幕单行多长比较合适？<span class="arrow">▼</span></button>
+          <div class="faq-a"><p>移动端建议单行不超过 16 个汉字，桌面端可放宽到 20 个左右。超过这个长度就要考虑拆行，并保证拆行位置符合语义停顿，避免把词语拆断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把中文字幕整理变成可复用的经验</h2>
+        <p>中午字幕一二三中文持续整理字幕格式、校对方法与显示规格相关内容。收藏本页或复制链接分享给需要的人，让中文字幕的整理工作更省力。</p>
+        <button class="btn btn-primary" id="shareBtn">复制本站链接分享</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>中午字幕一二三中文</h4>
+        <p>专注中文字幕整理、字幕格式解析与字幕工具观察。内容以可核对的操作经验为主，帮助读者更高效地处理中文字幕文件。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#topics">字幕专题</a></li>
+          <li><a href="#news">字幕资讯</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>专题分类</h4>
+        <ul>
+          <li><a href="#topics">格式解析</a></li>
+          <li><a href="#topics">字幕工具</a></li>
+          <li><a href="#topics">语言对照</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <ul>
+          <li>更新日期：2026 年 12 月 3 日</li>
+          <li>内容以字幕知识整理为主</li>
+          <li>图片来自公开图库资源</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 中午字幕一二三中文 · 中文字幕整理与解析内容站点</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#topicList .item-card');
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+
+  function applyFilter(cat,keyword){
+    var visible=0;
+    cards.forEach(function(card){
+      var okCat=(cat==='all'||card.dataset.cat===cat);
+      var okKw=(!keyword||card.dataset.title.indexOf(keyword)>-1||card.textContent.indexOf(keyword)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible!==0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter,searchInput.value.trim());
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(){
+    applyFilter(document.querySelector('.chip.active').dataset.filter,searchInput.value.trim());
+  });
+  searchInput.addEventListener('input',function(){
+    applyFilter(document.querySelector('.chip.active').dataset.filter,searchInput.value.trim());
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base=parseInt(btn.dataset.count,10);
+    var span=btn.querySelector('span');
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      span.textContent=base+(on?1:0);
+      btn.innerHTML=(on?'♥ ':'♡ ')+span.outerHTML+' 赞';
+      btn.classList.toggle('on',on);
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      },function(){
+        showToast('请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>480){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+          </html>
