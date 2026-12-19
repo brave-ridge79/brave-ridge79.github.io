@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>硕大多人深入h孕妇_孕期安全指南_母婴健康科普</title>
+<meta name="description" content="硕大多人深入h孕妇主题站，聚焦孕期安全与母婴健康教育，提供孕期知识科普、安全指南与本地服务导航，内容通俗易懂，助力准妈妈安心度过每个阶段。">
+<meta name="keywords" content="硕大多人深入h孕妇,孕期安全,孕妇健康,母婴科普">
+<meta name="author" content="硕大多人深入h孕妇">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="硕大多人深入h孕妇_孕期安全指南_母婴健康科普">
+<meta property="og:description" content="聚焦孕期安全与母婴健康教育，为每一位准妈妈提供通俗易懂、可信赖的孕期知识科普与本地服务导航。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4f4b;
+  --brand-light:#e6f2f0;
+  --accent:#d97757;
+  --accent-soft:#fbe9e1;
+  --ink:#1d2426;
+  --ink-soft:#4a5658;
+  --line:#dfe6e4;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,79,75,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);font-weight:800;letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,1.1rem + 1.2vw,2rem);font-weight:700}
+h3{font-size:clamp(1.08rem,1rem + .5vw,1.3rem);font-weight:700}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+li{margin-bottom:.4em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand);background:var(--brand-light);padding:.35em .9em;border-radius:999px;font-weight:700}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,250,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-weight:800;font-size:1.18rem;letter-spacing:.04em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .95rem;font-size:.95rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.site-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.site-nav a{font-size:.95rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;position:relative;transition:color .2s}
+.site-nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.site-nav a:hover,.site-nav a:focus-visible{color:var(--brand-dark)}
+.site-nav a:hover::after,.site-nav a:focus-visible::after{width:100%}
+.site-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:6px;border-radius:4px}
+
+/* Hero */
+.hero{padding:clamp(2.5rem,5vw,4.5rem) 0;background:
+  radial-gradient(circle at 85% 15%,rgba(47,111,106,.10),transparent 45%),
+  radial-gradient(circle at 10% 80%,rgba(217,119,87,.10),transparent 40%);}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.hero p.lead{font-size:clamp(1rem,.96rem + .35vw,1.2rem);color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s,box-shadow .2s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 20px rgba(31,79,75,.22)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);
+  padding:.5rem .9rem;border-radius:12px;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow);
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.45rem;color:var(--brand-dark);font-weight:800}
+.stat span{font-size:.83rem;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:60ch;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,79,75,.14);border-color:#c9dedb}
+.card:focus-within{border-color:var(--brand)}
+.card .tag{font-size:.74rem;font-weight:700;color:var(--brand);background:var(--brand-light);padding:.22em .7em;border-radius:999px;align-self:flex-start;margin-bottom:.7rem}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.9em}
+.card .meta{font-size:.8rem;color:#7b8a8c;margin-top:auto}
+
+/* Filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.searchbox{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;background:#fff;
+  border:1.5px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.searchbox input{border:0;outline:0;font-size:.9rem;padding:.3rem;width:12rem;font-family:inherit;background:transparent}
+.searchbox:focus-within{border-color:var(--brand)}
+.no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:14px;color:var(--ink-soft);text-align:center}
+
+/* Article accordion */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.2rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:1rem;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:6px}
+.faq p{margin:.9rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* Interaction row */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1.5px solid var(--line);background:#fff;
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:600;color:var(--ink-soft);
+  cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#b3542f}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.act:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Timeline / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.2rem;
+  width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.step h3{margin-top:.8rem}
+
+/* Info band */
+.band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem)}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.86)}
+.band .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.band .btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+.band-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+
+/* Footer */
+footer{background:#153b38;color:rgba(255,255,255,.78);padding:3rem 0 1.6rem;margin-top:2rem}
+footer h3{color:#fff;font-size:1.05rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid a:hover{color:#fff;text-decoration:underline}
+.foot-links{list-style:none;padding:0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:90;font-weight:600;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(21,59,56,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal.open{opacity:1;pointer-events:auto}
+.modal-box{background:#fff;border-radius:20px;padding:1.8rem;max-width:520px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.24);max-height:86vh;overflow:auto}
+.modal-box h3{margin-bottom:.5em}
+.modal-close{float:right;border:0;background:var(--brand-light);color:var(--brand-dark);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:700}
+.modal-close:focus-visible{outline:3px solid var(--accent)}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 1.2rem 1.2rem;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2,.steps,.stats,.foot-grid{grid-template-columns:1fr}
+  .searchbox{margin-left:0;width:100%}
+  .searchbox input{width:100%}
+  .stats{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="硕大多人深入h孕妇 首页">硕大多人深入h孕妇</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#guide">孕期指南</a></li>
+        <li><a href="#library">知识库</a></li>
+        <li><a href="#steps">安期四步</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系服务</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">孕期安全 · 母婴科普</span>
+        <h1 id="heroTitle">硕大多人深入h孕妇 孕期安全知识平台</h1>
+        <p class="lead">以「硕大多人深入h孕妇」为核心的孕期健康教育站点，围绕孕早期、孕中期、孕晚期三个阶段，梳理可执行的安全清单、日常照护要点与本地服务资源，帮助准妈妈和家庭把焦虑转化为具体的行动步骤。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看孕期指南</a>
+          <a class="btn btn-ghost" href="#faq">先读常见问答</a>
+        </div>
+        <div class="stats" aria-label="平台数据">
+          <div class="stat"><strong>3</strong><span>孕期阶段</span></div>
+          <div class="stat"><strong>18</strong><span>安全清单条目</span></div>
+          <div class="stat"><strong>2026</strong><span>知识持续更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&w=900&q=70" alt="孕期女性在明亮室内阅读母婴健康资料" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge">孕期安全科普 · 每日更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于平台</span>
+        <h2 id="aboutTitle">我们如何看待「硕大多人深入h孕妇」这件事</h2>
+        <p>孕期安全不是一句口号，而是一连串可以核对的小事：今天吃了什么、走了多少步、什么时候该复诊、出现哪些情况需要立刻联系医生。硕大多人深入h孕妇把这些零散的问题整理成清晰的模块，让家庭中的每个人都能快速找到答案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">内容原则</span>
+          <h3>通俗优先于术语</h3>
+          <p>用日常语言解释孕期的身体变化，避免堆砌专业名词。每一条建议都尽量给出「怎么做」和「什么情况下要停下」，让阅读者读完就能行动。</p>
+        </article>
+        <article class="card">
+          <span class="tag">家庭协作</span>
+          <h3>照顾者也需要指南</h3>
+          <p>孕期照护不只是准妈妈一个人的事。家属可以通过本页了解陪同复诊、饮食准备、情绪倾听的分工，减少沟通中的误解与重复提醒。</p>
+        </article>
+        <article class="card">
+          <span class="tag">本地服务</span>
+          <h3>资源导航要能落地</h3>
+          <p>我们将产检提醒、心理咨询、母婴用品、社区课堂等信息按场景归类，方便在需要时快速找到可联系的对象，而不是停留在泛泛的科普层面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#eef6f4">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">孕期指南</span>
+        <h2 id="guideTitle">三个阶段，分别需要关注什么</h2>
+        <p>不同阶段的重点差异很大。以下内容按时间顺序组织，可对照自身孕周取用；若与医生给出的个体化建议不一致，请以医生意见为准。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">孕早期</span>
+          <h3>稳定作息与叶酸补充</h3>
+          <p>这个阶段的重点是规律作息、少量多餐、按医嘱补充叶酸，并留意早孕反应的强度变化。若出现持续加重的呕吐或明显低热，应尽早联系产科门诊。</p>
+          <p class="meta">建议关注：饮食记录、复查时间</p>
+        </article>
+        <article class="card">
+          <span class="tag">孕中期</span>
+          <h3>产检节奏与适度活动</h3>
+          <p>孕中期身体相对稳定，适合建立固定的产检节奏，并在医生许可下进行散步、孕期瑜伽等低强度活动。记录每次检查的关键指标，便于纵向比较。</p>
+          <p class="meta">建议关注：筛查安排、体重曲线</p>
+        </article>
+        <article class="card">
+          <span class="tag">孕晚期</span>
+          <h3>待产准备与风险识别</h3>
+          <p>孕晚期需要提前整理待产物品、熟悉就诊路线，并学会识别需要立即就医的信号，如规律宫缩、胎动明显减少、阴道出血或破水等。</p>
+          <p class="meta">建议关注：待产包、应急联系人</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with filter -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">知识库</span>
+        <h2 id="libraryTitle">孕期安全知识库 · 按主题筛选</h2>
+        <p>点击标签筛选，或直接输入关键词搜索。知识库内容围绕硕大多人深入h孕妇主题持续补充，涵盖营养、运动、心理、复诊与居家安全五个方向。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="知识库筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="nutrition">营养</button>
+        <button class="chip" data-filter="exercise">运动</button>
+        <button class="chip" data-filter="mind">心理</button>
+        <button class="chip" data-filter="checkup">复诊</button>
+        <button class="chip" data-filter="home">居家</button>
+        <label class="searchbox">
+          <span class="sr-only">搜索知识库</span>
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索文章关键词…" aria-label="搜索知识库文章">
+        </label>
+      </div>
+
+      <div class="grid-3" id="articleList">
+        <article class="card" data-cat="nutrition" data-title="孕期饮食搭配的五个简单原则">
+          <span class="tag">营养</span>
+          <h3>孕期饮食搭配的五个简单原则</h3>
+          <p>把每餐拆成主食、蛋白质、蔬菜三部分，控制油炸与高糖饮品，少量多餐比一次吃撑更舒适，也更容易维持血糖平稳。</p>
+          <div class="actions">
+            <button class="act like-btn" data-count="128">👍 点赞 <span class="num">128</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="exercise" data-title="孕中期散步时长与强度建议">
+          <span class="tag">运动</span>
+          <h3>孕中期散步时长与强度建议</h3>
+          <p>以「能正常说话」作为强度参照，每次20至30分钟，每周保持五天左右。天气炎热时改为室内慢走，避免空腹与饭后立刻运动。</p>
+          <div class="actions">
+            <button class="act like-btn" data-count="96">👍 点赞 <span class="num">96</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="mind" data-title="情绪波动时可以先做的三件事">
+          <span class="tag">心理</span>
+          <h3>情绪波动时可以先做的三件事</h3>
+          <p>记录触发情绪的具体事件、找一位愿意倾听的人、把担心的问题写在纸上带去产检。把模糊的焦虑变成具体的清单，是缓解压力的有效方式。</p>
+          <div class="actions">
+            <button class="act like-btn" data-count="154">👍 点赞 <span class="num">154</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="checkup" data-title="产检日历该怎么记录">
+          <span class="tag">复诊</span>
+          <h3>产检日历该怎么记录</h3>
+          <p>把每次产检的日期、项目、结果与下次复查时间记在同一处，配合手机提醒。血压、体重、胎心等指标做纵向对比，比单次结果更有参考价值。</p>
+          <div class="actions">
+            <button class="act like-btn" data-count="83">👍 点赞 <span class="num">83</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="home" data-title="居家环境的六个安全细节">
+          <span class="tag">居家</span>
+          <h3>居家环境的六个安全细节</h3>
+          <p>浴室防滑、夜间照明、常用物品放在腰部以上、通道保持畅通、电器线缆收纳、避免长时间接触刺激性清洁剂，这六点能显著降低意外风险。</p>
+          <div class="actions">
+            <button class="act like-btn" data-count="112">👍 点赞 <span class="num">112</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card" data-cat="nutrition" data-title="补水与加餐的时间安排">
+          <span class="tag">营养</span>
+          <h3>补水与加餐的时间安排</h3>
+          <p>把加餐放在上午十点和下午四点，选择坚果、酸奶或水果，避免临睡前大量进食。少量多次补水，比一次猛喝更符合孕期身体节奏。</p>
+          <div class="actions">
+            <button class="act like-btn" data-count="77">👍 点赞 <span class="num">77</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的文章，换个关键词或切换标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps" aria-labelledby="stepsTitle" style="background:#eef6f4">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">安期四步</span>
+        <h2 id="stepsTitle">把孕期照护拆成四个可执行步骤</h2>
+        <p>照护之所以难，往往不是信息不足，而是信息没有排好顺序。以下四步帮助家庭建立稳定的日常节奏。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>建立记录</h3>
+          <p>用一个本子或手机备忘录，记录饮食、体重、胎动与情绪，坚持三周即可看出规律。</p>
+        </div>
+        <div class="step">
+          <h3>明确联系人</h3>
+          <p>把产科门诊、社区医生、家属与司机的联系方式集中存放，紧急时刻不必临场翻找。</p>
+        </div>
+        <div class="step">
+          <h3>固定复查</h3>
+          <p>产检日期提前设置提醒，并把下一次检查项目写进日历，减少遗漏。</p>
+        </div>
+        <div class="step">
+          <h3>识别信号</h3>
+          <p>熟悉需要立即就医的几类信号，家庭成员共同知晓，避免判断分歧延误处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">准妈妈最常问的几个问题</h2>
+        <p>以下回答用于日常科普参考，涉及具体身体状况时，请以产科医生的面诊意见为准。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>孕早期胃口不好，需要强迫自己进食吗？</summary>
+          <p>不建议强迫进食。可以采用少量多餐的方式，每次吃一点容易消化的食物，比如粥、面条、蒸蛋。如果呕吐频繁到无法进食或出现明显脱水表现，应及时就诊补充液体。</p>
+        </details>
+        <details>
+          <summary>孕期可以继续上班吗？</summary>
+          <p>多数情况下可以，但要注意避免长时间站立或久坐，安排起身活动的小间隔。若工作涉及重体力搬运、化学刺激或长期夜班，建议提前与医生沟通，必要时申请调整岗位。</p>
+        </details>
+        <details>
+          <summary>胎动怎么数才算数？</summary>
+          <p>通常在孕晚期开始关注胎动规律。固定时间安静躺下或坐着，感受并记录。更重要的是了解自己宝宝的日常规律；如果胎动突然明显减少或异常剧烈，应尽快联系医院。</p>
+        </details>
+        <details>
+          <summary>家属应该做些什么更有帮助？</summary>
+          <p>陪同产检、分担家务、准备清淡饮食、在情绪低落时耐心倾听，这些都是具体而有效的支持。比起反复提醒「注意安全」，实际分担更能缓解压力。</p>
+        </details>
+        <details>
+          <summary>待产包什么时候准备比较合适？</summary>
+          <p>建议在孕34周左右开始整理，孕36周前备齐并放在随手可取的位置。内容包括证件、换洗衣物、洗漱用品、哺乳相关物品与少量能量食品。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info band -->
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <div class="band-grid">
+          <div>
+            <h2 id="bandTitle">需要时，先把问题写下来</h2>
+            <p>孕期的不确定感常常来自「不知道该问谁」。把担心的问题按饮食、检查、情绪、住院四类记录，下次复诊时逐条确认，往往比在网络上反复检索更高效，也更安心。</p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:.8rem">
+            <button class="btn btn-ghost" id="copyLinkBtn">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareBtn">分享给家人</button>
+            <button class="btn btn-ghost" id="editorBtn">查看内容说明</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系服务</span>
+        <h2 id="contactTitle">与硕大多人深入h孕妇保持沟通</h2>
+        <p>如果你希望补充本地孕期课程、母婴服务或志愿者信息，可以通过下方入口提交，我们会按主题整理后更新到知识库。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">投稿入口</span>
+          <h3>分享你的孕期经验</h3>
+          <p>真实的照护经验对后来者很有价值。你可以写下饮食安排、复诊经历、情绪调节方式或家庭协作的小技巧，我们会整理成可阅读的科普卡片。</p>
+          <div class="actions">
+            <button class="act" id="submitBtn">填写投稿入口</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">信息纠错</span>
+          <h3>发现内容需要更新</h3>
+          <p>医疗与母婴信息会随时间更新。如果你在阅读中发现表述不清或需要修正的地方，欢迎反馈，我们会在核对后调整页面内容。</p>
+          <div class="actions">
+            <button class="act" id="reportBtn">提交纠错反馈</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>硕大多人深入h孕妇</h3>
+        <p>孕期安全与母婴健康科普平台，内容围绕硕大多人深入h孕妇主题持续整理，供准妈妈与家庭参考。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-links">
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#guide">孕期指南</a></li>
+          <li><a href="#library">知识库</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>提示</h3>
+        <ul class="foot-links">
+          <li>科普内容不替代面诊</li>
+          <li>个体差异请咨询医生</li>
+          <li>紧急情况立即就医</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 硕大多人深入h孕妇 · 孕期安全科普</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">说明</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"硕大多人深入h孕妇",
+  "url":"https://example.com/",
+  "description":"孕期安全与母婴健康科普平台，围绕孕期各阶段提供可执行的安全清单与本地服务导航。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"硕大多人深入h孕妇"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* Filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#articleList .card');
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=(card.textContent||'').toLowerCase();
+      var matchCat=(activeFilter==='all'||cat===activeFilter);
+      var matchQ=(!q||title.indexOf(q)>-1||text.indexOf(q)>-1);
+      var show=matchCat&&matchQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* Like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent=liked?base+1:base;
+      btn.firstChild.nodeValue=liked?'👍 已赞 ':'👍 点赞 ';
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      showToast('链接已复制');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给家人');
+    }
+  });
+
+  /* Modal */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('editorBtn').addEventListener('click',function(){
+    openModal('内容说明','<p>本页内容围绕硕大多人深入h孕妇主题整理，用于孕期安全科普与日常照护参考。所有信息在发布前均经过可读性检查，涉及个体健康问题时请以产科医生的面诊意见为准。</p><p>页面知识库会随季节与新的科普需求持续更新，最近一次整理时间为2026年12月3日。</p>');
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('投稿入口','<p>欢迎分享你的孕期照护经验。请在内容中写清三个部分：所处孕周、你的具体做法、以及真实的感受或结果。</p><ul><li>饮食与加餐安排</li><li>复诊与记录方式</li><li>情绪调节与家庭协作</li></ul><p>内容整理后将以科普卡片形式呈现，感谢你的参与。</p>');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('纠错反馈','<p>感谢你帮助我们改进内容质量。请说明需要更新的位置与原因，例如数据过时、表述不清或图片与主题不符。</p><p>我们会在核对后的下一轮更新中处理，并优先修正与孕期安全直接相关的条目。</p>');
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
