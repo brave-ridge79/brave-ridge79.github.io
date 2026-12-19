@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>管理系统平台开发_企业级后台定制开发_流程管理系统建设</title>
+<meta name="description" content="管理系统平台开发服务商，提供企业级后台系统定制、流程审批、数据看板与多端适配开发，助力组织高效协同与数字化转型。">
+<meta name="keywords" content="管理系统平台开发,企业管理系统开发,后台管理系统定制,流程管理系统建设">
+<meta name="author" content="云枢管理系统平台开发">
+<meta property="og:type" content="website">
+<meta property="og:title" content="管理系统平台开发_企业级后台定制开发_流程管理系统建设">
+<meta property="og:description" content="管理系统平台开发服务商，提供企业级后台系统定制、流程审批、数据看板与多端适配开发。">
+<meta name="theme-color" content="#1d4e89">
+<link rel="canonical" href="https://www.yunshu-sys.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "云枢管理系统平台开发",
+  "url": "https://www.yunshu-sys.com/",
+  "description": "专注于管理系统平台开发、企业级后台系统定制与流程管理系统建设的技术服务商。",
+  "foundingDate": "2014",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "滨江区智慧大道 268 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-888-0616",
+    "contactType": "sales",
+    "areaServed": "CN",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1d4e89;
+  --primary-dark:#143a66;
+  --primary-soft:#e8f0f9;
+  --accent:#0f9b8e;
+  --accent-soft:#e3f5f2;
+  --ink:#1b2430;
+  --ink-2:#3d4a5c;
+  --ink-3:#6b7789;
+  --line:#dbe3ee;
+  --bg:#f5f8fc;
+  --bg-2:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(21,58,102,.08);
+  --shadow-hover:0 14px 36px rgba(21,58,102,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;color:var(--primary-dark);
+  letter-spacing:.02em;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--primary-soft);border:1px solid var(--line);color:var(--primary-dark);
+  font-size:1.05rem;padding:.45rem .75rem;border-radius:10px;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none}
+.main-nav a.active{background:var(--primary);color:#fff}
+.header-cta{
+  background:var(--accent);color:#fff;padding:.55rem 1.05rem;border-radius:10px;
+  font-size:.92rem;font-weight:600;white-space:nowrap;margin-left:.5rem;
+}
+.header-cta:hover{background:#0c8478;text-decoration:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(15,155,142,.20),transparent 60%),
+    radial-gradient(700px 420px at 6% 110%,rgba(29,78,137,.22),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,#eef4fb 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#0a6d64;
+  font-size:.82rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;
+  border:1px solid rgba(15,155,142,.28);
+}
+h1{
+  font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.28;
+  margin:.9rem 0 .8rem;color:var(--primary-dark);letter-spacing:-.01em;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);margin:0 0 1.3rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:650;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--primary-dark);text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--primary-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;max-width:100%;margin:0;padding:0;list-style:none}
+.hero-stats li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--primary);line-height:1.3}
+.hero-stats span{font-size:.8rem;color:var(--ink-3)}
+.hero-figure{
+  position:relative;border-radius:18px;overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow-hover);background:#fff;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:.8rem;bottom:.8rem;right:.8rem;
+  background:rgba(20,58,102,.86);color:#fff;font-size:.8rem;
+  padding:.55rem .8rem;border-radius:10px;backdrop-filter:blur(4px);
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,3vw,2rem);color:var(--primary-dark);margin:0 0 .5rem;line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-3);font-size:.98rem}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.06em;
+  color:var(--accent);background:var(--accent-soft);border-radius:7px;padding:.15rem .55rem;margin-bottom:.6rem;
+}
+.white{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.25rem 1.35rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bed3ea}
+.card h3{font-size:1.08rem;margin:.1rem 0 .55rem;color:var(--primary-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary);font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+.card-meta{margin-top:auto;padding-top:.9rem;font-size:.82rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap}
+.pill{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.1rem .6rem;color:var(--ink-3)}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.2rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.on{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+.searchbox{display:flex;gap:.5rem;flex:1 1 240px;max-width:420px}
+.searchbox input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;
+  font-size:.93rem;font-family:inherit;background:#fff;color:var(--ink);
+  min-width:0;
+}
+.searchbox input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(29,78,137,.14)}
+.searchbox button{
+  border:none;background:var(--primary);color:#fff;border-radius:10px;
+  padding:0 1rem;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+}
+.searchbox button:hover{background:var(--primary-dark)}
+.empty-note{
+  display:none;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);
+  border-radius:12px;padding:1.4rem;font-size:.93rem;
+}
+.empty-note.show{display:block}
+
+/* cases list with like/fav */
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.case img{aspect-ratio:16/9;object-fit:cover;width:100%;background:#e9eff7}
+.case-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.case-body h3{font-size:1.05rem;margin:0 0 .5rem;color:var(--primary-dark)}
+.case-body p{margin:0 0 .85rem;font-size:.92rem;color:var(--ink-2)}
+.case-actions{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+  border-top:1px solid var(--line);padding-top:.85rem;
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.84rem;color:var(--ink-2);padding:.32rem .8rem;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s ease;
+}
+.act:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+.act.liked{background:#fdeaea;border-color:#f0b4b4;color:#c0392b;font-weight:600}
+.act.saved{background:var(--accent-soft);border-color:#9fdcd6;color:#0a6d64;font-weight:600}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.99rem;font-weight:650;color:var(--primary-dark);
+  font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--primary-soft)}
+.faq-q .sign{color:var(--accent);font-size:1.15rem;flex:none;transition:transform .25s ease}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* process steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;position:relative;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  font-size:.8rem;font-weight:800;color:#fff;background:var(--primary);
+  display:inline-block;padding:.1rem .5rem;border-radius:7px;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:0 0 .45rem;color:var(--primary-dark)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* lists */
+.rich-list{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.rich-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:.8rem 1rem;font-size:.94rem;color:var(--ink-2);
+}
+.rich-list li strong{color:var(--primary-dark)}
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:start}
+.prose p{color:var(--ink-2);font-size:.97rem;margin:0 0 1rem}
+.prose h3{font-size:1.1rem;color:var(--primary-dark);margin:1.4rem 0 .5rem}
+.prose h3:first-child{margin-top:0}
+.info-img{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.info-img figure{margin:0}
+.info-img figcaption{font-size:.82rem;color:var(--ink-3);padding:.7rem .9rem;background:#fff;border-top:1px solid var(--line)}
+
+/* contact */
+.contact-band{
+  background:linear-gradient(135deg,var(--primary-dark) 0%,var(--primary) 55%,#17695f 100%);
+  color:#fff;border-radius:18px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.contact-band h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .6rem}
+.contact-band p{color:rgba(255,255,255,.86);margin:0 0 1rem;font-size:.96rem}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;font-size:.94rem}
+.contact-list li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:.6rem .85rem}
+.contact-list b{color:#bff0e9}
+.copy-btn{
+  margin-top:.9rem;background:#fff;color:var(--primary-dark);border:none;border-radius:10px;
+  padding:.6rem 1.1rem;font-weight:650;font-size:.9rem;cursor:pointer;font-family:inherit;
+}
+.copy-btn:hover{background:#e9f2fb}
+
+/* footer */
+.site-footer{background:#14273f;color:#c6d3e2;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.4rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#a9bbd0;margin:0 0 .7rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.site-footer a{color:#c6d3e2;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#8fa4bd;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#14273f;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  max-width:calc(100% - 2rem);text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(15,32,54,.6);display:none;z-index:400;
+  padding:1rem;overflow:auto;
+}
+.modal.show{display:grid;place-items:center}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.4rem 1.5rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+.modal-card h3{margin:0 0 .6rem;color:var(--primary-dark);font-size:1.1rem}
+.modal-card p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-card label{display:block;font-size:.86rem;color:var(--ink-3);margin-bottom:.3rem}
+.modal-card input,.modal-card textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;margin-bottom:.9rem;color:var(--ink);
+}
+.modal-card textarea{min-height:96px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.65rem .6rem}
+  .header-cta{display:none}
+  .hero-grid,.two-col,.contact-band{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .searchbox{max-width:none}
+  body{font-size:.98rem}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{animation:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="云枢管理系统平台开发 首页">
+      <span class="mark" aria-hidden="true">云枢</span>
+      <span>管理系统平台开发</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#capability">核心能力</a></li>
+        <li><a href="#solution">解决方案</a></li>
+        <li><a href="#cases">案例展示</a></li>
+        <li><a href="#process">交付流程</a></li>
+        <li><a href="#insight">行业洞察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">免费方案评估</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">企业级 · 可交付 · 可演进</span>
+        <h1 id="heroTitle">管理系统平台开发，让组织流程与数据在一个平台上闭环</h1>
+        <p class="lead">云枢专注于管理系统平台开发与企业级后台系统定制，围绕审批流程、业务数据、权限体系与经营看板，为制造、零售、能源、政务等单位打造可由业务人员持续演进的数字化底座。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">获取定制方案</a>
+          <a class="btn btn-ghost" href="#cases">查看交付案例</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>12 年</b><span>管理系统平台开发经验</span></li>
+          <li><b>380+</b><span>企业级系统交付项目</span></li>
+          <li><b>99.95%</b><span>生产环境稳定运行率</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=70"
+             alt="管理系统平台开发中的数据看板与后台界面设计示意"
+             width="1000" height="688" loading="eager" decoding="async">
+        <figcaption>统一数据视图：流程、单据、权限与经营指标在同一平台呈现</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="capability" aria-labelledby="capTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">核心能力</span>
+        <h2 id="capTitle">从底层架构到业务细节，构建可长期运营的管理系统</h2>
+        <p>一套成熟的管理系统平台开发方案，既要支撑复杂权限与高频并发，也要让业务部门能自行调整表单与流程。以下能力模块可自由组合，按需分阶段建设。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">流</div>
+          <h3>流程引擎与审批编排</h3>
+          <p>可视化流程设计器支持多级条件分支、会签、加签、转办与撤回，审批节点可绑定角色、岗位与数据范围，满足采购、费用、合同、用工等各类内部流转场景。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">权</div>
+          <h3>细粒度权限体系</h3>
+          <p>基于组织架构、岗位、角色与数据维度的四层权限模型，字段级读写控制与操作日志留痕并行，支持多组织、多主体、多账簿的集团化授权管理。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">数</div>
+          <h3>数据集成与中台接口</h3>
+          <p>提供标准 API 网关、消息队列与定时同步任务，打通 ERP、CRM、MES、财务与人事系统，避免重复录入，让管理系统平台开发成果融入既有信息化环境。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">报</div>
+          <h3>经营报表与实时看板</h3>
+          <p>面向管理层的指标看板支持钻取、联动与阈值预警，单据时效、流程积压、成本波动等异常自动推送，帮助管理者从数据中快速定位问题环节。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">端</div>
+          <h3>多端适配与移动协同</h3>
+          <p>后台系统定制同时覆盖 PC 管理端、移动审批端与小程序查询端，响应式布局与离线缓存策略结合，一线人员在车间与门店也能顺畅提交与处理单据。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>安全合规与运维保障</h3>
+          <p>等保要求下的登录审计、加密传输、敏感脱敏与水印防截屏，配套灰度发布、容灾备份与性能监控，确保系统上线后长期稳定可维护。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solution" class="white" aria-labelledby="solTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">解决方案</span>
+        <h2 id="solTitle">按行业属性拆解的管理系统平台开发路径</h2>
+        <p>不同组织的业务流程差异明显，我们以行业共性为基础，叠加可配置的行业组件，缩短从需求调研到上线的周期。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <h3>制造运营管理系统建设</h3>
+          <p>覆盖生产排程、工单报工、设备点检、质量追溯与库存盘点，车间终端与管理后台数据同源，解决纸质记录滞后与统计口径不一致的问题。</p>
+          <div class="card-meta"><span class="pill">生产制造</span><span class="pill">质量追溯</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>连锁零售后台系统定制</h3>
+          <p>门店巡检、商品调价、会员权益、促销审批与区域业绩看板一体化，总部策略下发到门店执行形成闭环，区域经理可按权限查看所属门店明细。</p>
+          <div class="card-meta"><span class="pill">连锁门店</span><span class="pill">业财一体</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>项目型企业管理平台</h3>
+          <p>围绕立项、预算、合同、进度、验收与回款全周期管理，人力投入与费用支出按项目归集，为工程、设计、咨询类企业提供精细化核算能力。</p>
+          <div class="card-meta"><span class="pill">项目核算</span><span class="pill">合同管理</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>能源与公用事业运维平台</h3>
+          <p>设备台账、巡检计划、缺陷上报、抢修派单与备件管理串联，移动端现场拍照与定位记录自动归档，便于事后追溯与安全责任界定。</p>
+          <div class="card-meta"><span class="pill">设备运维</span><span class="pill">现场作业</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>政企内部流程管理系统建设</h3>
+          <p>公文流转、请休假、用车、资产领用与督查督办等高频事项线上办理，办理时限自动提醒，超时环节向上级管理者推送预警，提升内部办事效率。</p>
+          <div class="card-meta"><span class="pill">内部办公</span><span class="pill">督查督办</span></div>
+        </article>
+        <article class="card reveal">
+          <h3>集团多业态协同管理</h3>
+          <p>多法人主体下的统一账号、统一字典与统一审批入口，各业务线保留独立数据域，集团层面可按需汇总，兼顾管控强度与单位自主性。</p>
+          <div class="card-meta"><span class="pill">集团管控</span><span class="pill">多租户</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">案例展示</span>
+        <h2 id="caseTitle">近期交付的企业级后台系统定制项目</h2>
+        <p>以下项目均已完成上线验收并进入运维阶段。可通过标签筛选或输入关键词检索，查看不同规模与行业的系统形态。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="案例标签筛选">
+          <button class="chip on" data-tag="全部" type="button">全部</button>
+          <button class="chip" data-tag="制造" type="button">制造</button>
+          <button class="chip" data-tag="零售" type="button">零售</button>
+          <button class="chip" data-tag="项目" type="button">工程项目</button>
+          <button class="chip" data-tag="政企" type="button">政企</button>
+        </div>
+        <div class="searchbox">
+          <input type="search" id="caseSearch" placeholder="搜索案例名称或关键词" aria-label="搜索案例">
+          <button type="button" id="caseSearchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="caseGrid">
+        <article class="case reveal" data-tag="制造" data-title="华东精密零部件集团 生产运营管控平台">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70"
+               alt="制造企业生产运营管控平台开发现场与车间数据采集终端" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>华东精密零部件集团 生产运营管控平台</h3>
+            <p>覆盖 6 个生产基地的工单派发、报工采集与质量异常处理，审批平均时长从 2.3 天缩短至 4 小时，月度统计由人工整理改为自动汇总。</p>
+            <div class="case-actions">
+              <button class="act like" data-count="86" type="button">♡ 点赞 <span class="n">86</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span class="pill">系统开发周期 14 周</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-tag="零售" data-title="连锁茶饮品牌 门店巡检与加盟结算系统">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70"
+               alt="连锁零售门店管理系统后台定制中的巡检任务与业绩看板界面" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>连锁茶饮品牌 门店巡检与加盟结算系统</h3>
+            <p>1200 余家门店的巡检打分、整改跟踪与月度分账线上完成，督导人员移动端提交记录，总部看板实时呈现区域排名与异常门店清单。</p>
+            <div class="case-actions">
+              <button class="act like" data-count="124" type="button">♡ 点赞 <span class="n">124</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span class="pill">多端协同</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-tag="项目" data-title="市政设计院 项目全过程管理系统">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70"
+               alt="工程项目管理系统平台开发中的合同与进度管理界面" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>市政设计院 项目全过程管理系统</h3>
+            <p>立项预算、出图进度与外协费用统一归集到项目主档，项目负责人可随时查看工时投入与收款节点，跨部门协作事项通过流程自动流转。</p>
+            <div class="case-actions">
+              <button class="act like" data-count="57" type="button">♡ 点赞 <span class="n">57</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span class="pill">项目核算</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-tag="政企" data-title="区级政务服务 内部督查督办平台">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=70"
+               alt="政企内部流程管理系统建设中的任务督办与时限提醒界面" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>区级政务服务 内部督查督办平台</h3>
+            <p>围绕领导交办事项建立台账，任务分解、办理反馈与时限预警全程留痕，逾期事项自动向分管负责人推送提醒，年度办结率提升至 97%。</p>
+            <div class="case-actions">
+              <button class="act like" data-count="73" type="button">♡ 点赞 <span class="n">73</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span class="pill">安全合规</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-tag="制造" data-title="新能源电池企业 设备点检与备件系统">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70"
+               alt="设备运维管理系统平台开发中的点检计划与备件库存数据" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>新能源电池企业 设备点检与备件系统</h3>
+            <p>点检路线按班次自动生成，现场扫码确认与拍照上传同步完成，备件领用与库存联动，设备停机时长同比下降 31%。</p>
+            <div class="case-actions">
+              <button class="act like" data-count="41" type="button">♡ 点赞 <span class="n">41</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span class="pill">移动端适配</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case reveal" data-tag="零售" data-title="家居零售集团 供应商协同与结算平台">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70"
+               alt="零售企业后台系统定制中的供应商协同与结算流程界面" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <h3>家居零售集团 供应商协同与结算平台</h3>
+            <p>对账单据在线确认、返利与折扣规则按合同自动计算，供应商可自助查询结算进度，财务对账人力投入减少约四成。</p>
+            <div class="case-actions">
+              <button class="act like" data-count="66" type="button">♡ 点赞 <span class="n">66</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <span class="pill">业财一体</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的案例，请尝试更换标签或关键词，例如「制造」「审批」「结算」。</p>
+    </div>
+  </section>
+
+  <section id="process" class="white" aria-labelledby="procTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">交付流程</span>
+        <h2 id="procTitle">四阶段推进，让管理系统平台开发过程可预期</h2>
+        <p>我们以里程碑拆解风险，每个阶段均有明确的交付物与验收标准，避免需求反复与工期失控。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>需求梳理与蓝图设计</h3>
+          <p>驻场访谈业务骨干，梳理现有流程痛点与数据口径，输出功能清单、流程蓝图与分期建设建议，明确优先级与里程碑。</p>
+        </div>
+        <div class="step reveal">
+          <h3>原型确认与架构搭建</h3>
+          <p>关键页面输出可点击原型供业务试描，同步完成技术选型、数据模型设计与接口规范，确定多端适配与安全方案。</p>
+        </div>
+        <div class="step reveal">
+          <h3>迭代开发与联调测试</h3>
+          <p>两周一迭代，每轮交付可演示版本；集成测试覆盖权限、并发与异常场景，配合压力测试验证系统承载能力。</p>
+        </div>
+        <div class="step reveal">
+          <h3>上线培训与持续运维</h3>
+          <p>提供分角色操作手册与视频培训，上线后进入稳定期保障，按季度评估使用情况并给出优化建议与迭代计划。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insTitle">
+    <div class="wrap two-col">
+      <div class="prose reveal">
+        <span class="tag">行业洞察</span>
+        <h2 id="insTitle" style="font-size:clamp(1.35rem,3vw,2rem);color:var(--primary-dark);margin:0 0 .8rem;line-height:1.35;">后台系统定制正在从“功能上线”走向“持续演进”</h2>
+        <h3>表单与流程的自助配置成为刚需</h3>
+        <p>过去企业采购的标准化软件往往在上线一年后就与业务脱节，原因在于组织调整、考核口径变化无法及时反映到系统中。越来越多客户在规划管理系统平台开发时，会要求提供表单设计器、流程编排器与字段扩展能力，让业务管理员在受控范围内自行调整，从而降低对开发排期的依赖。</p>
+        <h3>数据口径统一比功能数量更重要</h3>
+        <p>在调研阶段我们发现，同一指标在销售、财务与生产部门常出现三种算法。系统建设时若不先定义主数据与指标口径，功能做得再多也只是把分歧搬到线上。我们在方案中通常先落地组织、客商、物料与项目四类主数据，再叠加业务单据，保证后续看板与管理分析可信可用。</p>
+        <h3>移动端不是附属，而是现场作业主入口</h3>
+        <p>车间巡检、门店巡店、设备点检这类场景，使用者很少回到电脑前补录。后台系统定制需要在移动端保留完整的拍照、定位、扫码与离线提交能力，并在断网时缓存草稿，恢复网络后自动重传，避免一线人员因体验不佳而退回纸质台账。</p>
+        <h3>稳定性与安全需要在上线前就写进方案</h3>
+        <p>权限越细、流程越复杂，越需要在设计阶段考虑性能与审计。我们会在架构评审时同步确认数据分片策略、热点表索引方案与操作日志留存周期，并在上线前完成等保自查清单，减少后期整改成本。</p>
+      </div>
+      <div class="reveal">
+        <div class="info-img">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70"
+                 alt="管理系统平台开发团队与客户业务方共同评审流程蓝图的工作场景" loading="lazy" width="800" height="533">
+            <figcaption>业务方与开发团队共同确认流程蓝图与数据口径，是系统长期可用的前提。</figcaption>
+          </figure>
+        </div>
+        <ul class="rich-list" style="margin-top:1.1rem">
+          <li><strong>需求可追溯：</strong>每条需求对应到具体角色与使用场景，避免上线后无人使用。</li>
+          <li><strong>接口先行：</strong>与既有系统对接的字段映射在开发前完成确认，减少集成返工。</li>
+          <li><strong>权限最小化：</strong>按岗位授予最小必要数据范围，敏感操作全部留痕。</li>
+          <li><strong>灰度验证：</strong>先在一个业务单元试点运行，稳定后再全量推广。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="white" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于管理系统平台开发的常见疑问</h2>
+        <p>点击问题可展开查看解答，如仍有疑问欢迎在下方联系我们。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一套管理系统平台开发通常需要多长时间？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>视功能范围与集成复杂度而定。以覆盖审批流、主数据与经营看板的中等规模系统为例，从需求梳理到试点上线一般在 10 至 16 周；若涉及多个业务系统对接或集团多主体授权，通常会拆分为两到三期推进，每期独立验收，降低一次性投入风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">后台系统定制如何与现有 ERP、财务软件对接？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们会先确认对方系统可提供的接口形式，包括标准 API、数据库视图或中间文件交换。开发前完成字段映射与主数据对齐，并通过接口网关统一管理鉴权、限流与重试机制。对于不支持接口的老系统，可采用定时导出与校验对账的方式过渡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">业务部门可以在上线后自行调整流程吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们提供可视化流程编排与表单配置能力，经过培训的业务管理员能够调整审批节点、增加审批人、修改必填项与展示字段。涉及数据结构变更的调整，我们会开放配置入口并限制在管理员权限内操作，同时保留版本记录以便回滚。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">系统部署方式有哪几种选择？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持公有云、私有云与本地机房三种部署形态。对数据合规要求较高的单位可选择本地部署并配合堡垒机与审计系统；对快速上线有要求的团队可选择云上托管，由我们负责版本升级与备份策略。两种方式均提供完整源码交付选项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">系统上线后的运维与迭代怎么安排？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>上线后进入稳定期保障，包含日常巡检、故障响应与版本升级。我们按季度与业务方复盘使用数据，识别低效环节并给出优化建议；后续需求按优先级排序，纳入迭代计划，确保系统随着组织变化持续演进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何保障系统数据安全与权限合规？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>方案阶段即纳入安全设计：账号与组织对接、双因素登录、传输与存储加密、字段级脱敏、操作日志完整留痕以及敏感页面水印。上线前提供等保自查对照清单，协助客户完成安全评估与整改确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-band reveal">
+        <div>
+          <h2 id="contactTitle">开始一次管理系统平台开发的方案沟通</h2>
+          <p>告诉我们你的组织规模、现有系统与最想解决的三个流程问题，我们会在两个工作日内给出初步建设建议与分期路线。</p>
+          <a class="btn btn-ghost" href="#top" style="background:#fff">返回页面顶部</a>
+        </div>
+        <div>
+          <ul class="contact-list">
+            <li>咨询热线：<b>400-888-0616</b>（工作日 9:00–18:00）</li>
+            <li>商务邮箱：<b>hello@yunshu-sys.com</b></li>
+            <li>办公地址：杭州滨江区智慧大道 268 号云枢大厦 11 层</li>
+            <li>服务范围：管理系统平台开发、企业级后台系统定制与流程管理系统建设</li>
+          </ul>
+          <button class="copy-btn" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>云枢管理系统平台开发</h3>
+        <p>专注企业级管理系统平台开发与后台系统定制，提供流程审批、数据集成、经营看板与多端适配的一体化建设服务。</p>
+        <p>以可配置、可演进为原则，帮助组织把流程沉淀为可复用的数字资产。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#capability">核心能力</a></li>
+          <li><a href="#solution">解决方案</a></li>
+          <li><a href="#cases">案例展示</a></li>
+          <li><a href="#process">交付流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#solution">企业管理系统开发</a></li>
+          <li><a href="#solution">后台管理系统定制</a></li>
+          <li><a href="#process">流程管理系统建设</a></li>
+          <li><a href="#insight">系统集成与数据治理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <p>如需了解管理系统平台开发报价与排期，欢迎通过电话或邮件与我们沟通。</p>
+        <ul>
+          <li>电话：400-888-0616</li>
+          <li>邮箱：hello@yunshu-sys.com</li>
+          <li><a href="#contact">商务合作入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 云枢管理系统平台开发 版权所有</span>
+      <span>浙ICP备 2026000000 号 · 企业级后台系统定制服务商</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提交需求评估</h3>
+    <p>填写企业名称与关注的问题类型，我们会安排顾问与你联系。</p>
+    <label for="mCompany">企业名称</label>
+    <input id="mCompany" type="text" placeholder="例如：某某实业有限公司">
+    <label for="mMsg">希望优先解决的流程问题</label>
+    <textarea id="mMsg" placeholder="例如：采购审批链路长、报表依赖人工汇总"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $ = function(s,ctx){return (ctx||document).querySelector(s);};
+  var $$ = function(s,ctx){return Array.prototype.slice.call((ctx||document).querySelectorAll(s));};
+
+  /* toast */
+  var toastEl = $('#toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = $('#navToggle'), mainNav = $('#mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  $$('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* scroll spy */
+  var navLinks = $$('#mainNav a');
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function spy(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec,i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', spy, {passive:true});
+  spy();
+
+  /* case filter */
+  var chips = $$('#chips .chip');
+  var grid = $('#caseGrid');
+  var cases = $$('.case', grid);
+  var searchInput = $('#caseSearch');
+  var emptyNote = $('#emptyNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cases.forEach(function(c){
+      var tagOk = (currentTag === '全部') || (c.dataset.tag === currentTag);
+      var text = (c.dataset.title + ' ' + c.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      chips.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  $('#caseSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(!searchInput.value.trim() && currentTag === '全部'){ toast('已显示全部案例'); }
+    else { toast('已按条件完成筛选'); }
+  });
+
+  /* like / save */
+  $$('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var count = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        count++;
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        toast('感谢点赞，已添加到热门案例');
+      } else {
+        count--;
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+      }
+      btn.dataset.count = count;
+      n.textContent = count;
+    });
+  });
+  $$('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏该案例，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  $('#copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function ok(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); ok(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* modal */
+  var modal = $('#modal');
+  function openModal(){
+    modal.classList.add('show');
+    $('#mCompany').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  $$('.header-cta, .hero-actions .btn-primary').forEach(function(el){
+    el.addEventListener('click', function(e){
+      if(el.classList.contains('header-cta')){
+        e.preventDefault();
+        openModal();
+      }
+    });
+  });
+  $('#modalCancel').addEventListener('click', closeModal);
+  $('#modalSubmit').addEventListener('click', function(){
+    var company = $('#mCompany').value.trim();
+    if(!company){
+      toast('请先填写企业名称');
+      $('#mCompany').focus();
+      return;
+    }
+    closeModal();
+    toast('需求已提交，顾问将在两个工作日内联系你');
+    $('#mCompany').value = '';
+    $('#mMsg').value = '';
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* back to top */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    $$('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    $$('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
